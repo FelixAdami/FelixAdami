@@ -21,6 +21,12 @@ Free University of Bozen-Bolzano (unibz)
 - **AWS Certified Cloud Practitioner** – Amazon Web Services
 - **CompTIA A+** – CompTIA
 
+## 🌍 Languages
+
+- **German:** C2 – Proficient
+- **English:** B2 – Upper Intermediate
+- **Italian:** B1 – Intermediate
+
 ## 🛠️ Tech Stack
 
 ### Programming Languages
